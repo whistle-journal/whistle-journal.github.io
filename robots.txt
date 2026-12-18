@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://whistle-journal.github.io/sitemap.xml
